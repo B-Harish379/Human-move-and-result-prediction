@@ -12,6 +12,7 @@ __pycache__/
 *.sqlite3
 *.db
 *.log
+*.err
 *.tmp
 /data/saved_positions.json
 
