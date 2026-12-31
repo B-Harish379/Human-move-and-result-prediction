@@ -1,0 +1,13 @@
+python-chess
+maia2
+zstandard
+torch
+pandas
+numpy
+lightgbm
+scikit-learn
+fastapi
+uvicorn
+pytest
+httpx
+streamlit

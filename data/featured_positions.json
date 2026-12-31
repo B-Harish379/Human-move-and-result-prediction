@@ -1,0 +1,97 @@
+[
+  {
+    "name": "Hit Open 2024 \u00b7 Ceschia, Ivano vs Zlatanovic, Srdjan \u00b7 move 25 \u00b7 White win",
+    "fen": "1q2kr2/rp2p1Q1/pN2p2p/2P1p3/3nP3/1P5P/PB3PP1/3R2K1 w - - 2 25",
+    "white_elo": 2183,
+    "black_elo": 1675,
+    "wdl_aware": {
+      "white": 0.9844142362923539,
+      "draw": 0.007476231313587967,
+      "black": 0.00810953239405805
+    },
+    "wdl_unaware": {
+      "white": 0.8924590266325104,
+      "draw": 0.018274376834167726,
+      "black": 0.08926659653332195
+    },
+    "actual_result": "White win",
+    "game_id": "hFsFDb5P",
+    "confidence": 0.9844142362923539
+  },
+  {
+    "name": "21st Indian National Women Team Chess Championship 2023-24 \u00b7 Soumya, Swaminathan vs Palak Thakur \u00b7 move 17 \u00b7 White win",
+    "fen": "r2qk2r/ppp2pbp/1nn5/4pPPQ/4P2P/2N1B3/PPP3B1/3RK2R b Kkq - 2 17",
+    "white_elo": 2259,
+    "black_elo": 1485,
+    "wdl_aware": {
+      "white": 0.9830767674643627,
+      "draw": 0.007225783499640965,
+      "black": 0.0096974490359965
+    },
+    "wdl_unaware": {
+      "white": 0.8996894143982027,
+      "draw": 0.006886317068520484,
+      "black": 0.09342426853327679
+    },
+    "actual_result": "White win",
+    "game_id": "hK2iWQfX",
+    "confidence": 0.9830767674643627
+  },
+  {
+    "name": "Group A \u00b7 Livaic, Leon vs Predke, Alexandr \u00b7 move 18 \u00b7 Draw",
+    "fen": "5rk1/pp1rppbp/5np1/q2P2B1/8/1QN4P/PP2RPP1/R5K1 w - - 3 18",
+    "white_elo": 2549,
+    "black_elo": 2673,
+    "wdl_aware": {
+      "white": 0.028597788493491236,
+      "draw": 0.8981477310152801,
+      "black": 0.07325448049122864
+    },
+    "wdl_unaware": {
+      "white": 0.4699607304563552,
+      "draw": 0.0773929669163448,
+      "black": 0.4526463026273
+    },
+    "actual_result": "Draw",
+    "game_id": "1ej5qgtk",
+    "confidence": 0.8981477310152801
+  },
+  {
+    "name": "360 One Wealth All India Grand Prix Series - IV \u00b7 Muthe Dhruv vs Kapadi Yash \u00b7 move 34 \u00b7 Black win",
+    "fen": "r3r1k1/p1b2p2/1pp5/5b1P/2P1p2q/1P6/P1BR1P2/2B2KR1 b - - 1 34",
+    "white_elo": 1539,
+    "black_elo": 1779,
+    "wdl_aware": {
+      "white": 0.01418435896093889,
+      "draw": 0.012919625746829184,
+      "black": 0.9728960152922319
+    },
+    "wdl_unaware": {
+      "white": 0.027269273070482256,
+      "draw": 0.008053714624047966,
+      "black": 0.9646770123054699
+    },
+    "actual_result": "Black win",
+    "game_id": "i6MkdzK4",
+    "confidence": 0.9728960152922319
+  },
+  {
+    "name": "Caplin Hastings Masters 2023 \u00b7 Vasiliadis, Theodoros vs Boswell, Jacob Connor \u00b7 move 38 \u00b7 Black win",
+    "fen": "6k1/p1qb2p1/6Qp/2n1p3/2P3RP/4P1P1/3r3K/8 w - - 2 38",
+    "white_elo": 1845,
+    "black_elo": 2235,
+    "wdl_aware": {
+      "white": 0.013970072410323098,
+      "draw": 0.013665791829963006,
+      "black": 0.9723641357597139
+    },
+    "wdl_unaware": {
+      "white": 0.041965774306493,
+      "draw": 0.03357025820445877,
+      "black": 0.9244639674890481
+    },
+    "actual_result": "Black win",
+    "game_id": "SRVnj4qB",
+    "confidence": 0.9723641357597139
+  }
+]

@@ -1,0 +1,33 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# App/runtime caches, logs, and local saved positions
+/cache/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+*.tmp
+/data/saved_positions.json
+
+# Large raw and derived datasets are not needed to run the app
+/data/*
+!/data/featured_positions.json
+!/data/classical_v4_fide_2024/
+/data/classical_v4_fide_2024/*
+!/data/classical_v4_fide_2024/ATTRIBUTION.txt
+
+# Local credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Operating-system files
+.DS_Store
+Thumbs.db

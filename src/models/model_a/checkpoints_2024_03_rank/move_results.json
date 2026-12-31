@@ -1,0 +1,205 @@
+{
+  "aware": {
+    "summary": {
+      "raw Maia2": {
+        "top1": 0.5385453554889675,
+        "top3": 0.81653500408608,
+        "logloss": 1.464862212698596
+      },
+      "Stockfish top move": {
+        "top1": 0.39553255243802776,
+        "top3": 0.66412421683465,
+        "logloss": 2.0245608913337803
+      },
+      "LightGBM (ours)": {
+        "top1": 0.5476709343503132,
+        "top3": 0.8240261509125579,
+        "logloss": 1.4470244250683681
+      }
+    },
+    "diff": {
+      "raw Maia2|top1": [
+        0.009125578861345685,
+        0.0031595549494781382,
+        0.014921512985380221
+      ],
+      "raw Maia2|top3": [
+        0.00749114682647789,
+        0.0033068053920828817,
+        0.012172206985286253
+      ],
+      "raw Maia2|ll": [
+        -0.017837787630227808,
+        -0.025142179136050602,
+        -0.009336112634071813
+      ],
+      "Stockfish top move|top1": [
+        0.15213838191228546,
+        0.14054301434776245,
+        0.1637589719091532
+      ],
+      "Stockfish top move|top3": [
+        0.15990193407790798,
+        0.14841919520567406,
+        0.17116954471445447
+      ],
+      "Stockfish top move|ll": [
+        -0.5775364662654121,
+        -0.5974680737342777,
+        -0.5522135320478504
+      ]
+    },
+    "meta": {
+      "features": [
+        "ply",
+        "n_cands",
+        "sf_cp_after",
+        "sf_rank",
+        "gap_to_best",
+        "is_capture",
+        "gives_check",
+        "is_promotion",
+        "is_castle",
+        "piece_type",
+        "sf_best_cp",
+        "sf_gap12",
+        "sf_gap13",
+        "sf_prev_cp",
+        "sf_swing",
+        "mat_diff",
+        "mat_total",
+        "phase",
+        "n_legal",
+        "in_check",
+        "halfmove_clock",
+        "fullmove",
+        "pawns_doubled_me",
+        "pawns_isolated_me",
+        "pawns_passed_me",
+        "pawns_doubled_op",
+        "pawns_isolated_op",
+        "pawns_passed_op",
+        "king_danger_me",
+        "king_danger_op",
+        "bishop_pair_me",
+        "bishop_pair_op",
+        "mob_me",
+        "mob_op",
+        "endgame_type",
+        "is_repetition",
+        "recent_forcing",
+        "maia_prob",
+        "maia_rank",
+        "maia_prob_rel",
+        "maia_prob_norm",
+        "maia_win_prob",
+        "elo_self",
+        "elo_oppo",
+        "elo_diff"
+      ],
+      "temperature": 0.8924703518715347,
+      "eps": 0.03152972611890448,
+      "objective": "lambdarank"
+    }
+  },
+  "unaware": {
+    "summary": {
+      "raw Maia2": {
+        "top1": 0.5329610460365023,
+        "top3": 0.8079542359030237,
+        "logloss": 1.5086811884187181
+      },
+      "Stockfish top move": {
+        "top1": 0.39553255243802776,
+        "top3": 0.66412421683465,
+        "logloss": 2.0245608913337803
+      },
+      "LightGBM (ours)": {
+        "top1": 0.5399073821846908,
+        "top3": 0.8143557613729229,
+        "logloss": 1.4855839421744303
+      }
+    },
+    "diff": {
+      "raw Maia2|top1": [
+        0.006946336148188514,
+        0.0015046388412822025,
+        0.01173144580331715
+      ],
+      "raw Maia2|top3": [
+        0.006401525469899139,
+        0.0008260963882298078,
+        0.010111519059159624
+      ],
+      "raw Maia2|ll": [
+        -0.023097246244287772,
+        -0.030706415746144845,
+        -0.014598957290756347
+      ],
+      "Stockfish top move|top1": [
+        0.14437482974666305,
+        0.13242553828728507,
+        0.15571859383971834
+      ],
+      "Stockfish top move|top3": [
+        0.15023154453827292,
+        0.13946018436500893,
+        0.16002878344466007
+      ],
+      "Stockfish top move|ll": [
+        -0.5389769491593499,
+        -0.5594257885154807,
+        -0.5154755878388252
+      ]
+    },
+    "meta": {
+      "features": [
+        "ply",
+        "n_cands",
+        "sf_cp_after",
+        "sf_rank",
+        "gap_to_best",
+        "is_capture",
+        "gives_check",
+        "is_promotion",
+        "is_castle",
+        "piece_type",
+        "sf_best_cp",
+        "sf_gap12",
+        "sf_gap13",
+        "sf_prev_cp",
+        "sf_swing",
+        "mat_diff",
+        "mat_total",
+        "phase",
+        "n_legal",
+        "in_check",
+        "halfmove_clock",
+        "fullmove",
+        "pawns_doubled_me",
+        "pawns_isolated_me",
+        "pawns_passed_me",
+        "pawns_doubled_op",
+        "pawns_isolated_op",
+        "pawns_passed_op",
+        "king_danger_me",
+        "king_danger_op",
+        "bishop_pair_me",
+        "bishop_pair_op",
+        "mob_me",
+        "mob_op",
+        "endgame_type",
+        "is_repetition",
+        "recent_forcing",
+        "maia_prob_base",
+        "maia_rank_base",
+        "maia_prob_base_rel",
+        "maia_prob_base_norm",
+        "maia_win_prob_base"
+      ],
+      "temperature": 0.8924703518715347,
+      "eps": 0.03152972611890448,
+      "objective": "lambdarank"
+    }
+  }
+}

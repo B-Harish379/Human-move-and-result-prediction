@@ -1,0 +1,2 @@
+src/models/maia2/rapid_model.pt filter=lfs diff=lfs merge=lfs -text
+engine/stockfish/stockfish-windows-x86-64-universal.exe filter=lfs diff=lfs merge=lfs -text

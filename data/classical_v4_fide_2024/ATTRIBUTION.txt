@@ -1,0 +1,5 @@
+Source: Lichess open database, official tournament broadcasts, January-April 2024.
+Download index: https://database.lichess.org/
+Broadcast PGNs are published under Creative Commons Attribution-ShareAlike 4.0 (CC BY-SA 4.0).
+Sample: 5,000 distinct standard classical games with both FIDE IDs, FIDE Elo 1400-2700, base time control >= 60 minutes; 3 sampled positions per game.
+Engine-derived features were generated locally for the result model.
